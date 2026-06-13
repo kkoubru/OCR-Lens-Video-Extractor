@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Professional Polish Corporate Dark Theme Color Overrides */
+  --color-slate-50: #f8fafc;
+  --color-slate-100: #E0E0E0;
+  --color-slate-200: #CCCCCC;
+  --color-slate-300: #A0A0A0;
+  --color-slate-400: #888888;
+  --color-slate-500: #666666;
+  --color-slate-600: #444444;
+  --color-slate-700: #2A2A2A;
+  --color-slate-800: #333333;
+  --color-slate-850: #222222;
+  --color-slate-900: #141414;
+  --color-slate-950: #0F0F0F;
+
+  /* Map Sky/Cyan elements to the solid high-vibrancy Blue of the theme */
+  --color-sky-50: #eff6ff;
+  --color-sky-100: #dbeafe;
+  --color-sky-200: #bfdbfe;
+  --color-sky-300: #93c5fd;
+  --color-sky-400: #60a5fa;
+  --color-sky-500: #3b82f6;
+  --color-sky-600: #2563eb;
+  --color-sky-700: #1d4ed8;
+  --color-sky-850: #1e3a8a;
+  --color-sky-900: #1e3a8a;
+}
+
+/* Custom scrollbar configurations for a fluent modern dark look */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #141414;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #333333;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #444444;
+}
+
+.frosted-glass {
+  background: #141414;
+}
+
+.acrylic-card {
+  background: #141414;
+  border: 1px solid #333333;
+}
+

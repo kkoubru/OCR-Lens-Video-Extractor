@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Screen Portion OCR Suite",
+  "description": "Extract text from running videos, screen shares, and regional crops. Supports real-time local OCR, keyboard shortcuts, Gemini-powered text refinement, and batch media processing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
